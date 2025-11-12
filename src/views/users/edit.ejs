@@ -1,0 +1,17 @@
+
+<h2>Edit User</h2>
+<form method="POST" action="/api/users/view/edit/<%= user._id %>">
+    <div class="mb-3">
+        <label>Name</label>
+        <input name="name" class="form-control" value="<%= user.name %>">
+    </div>
+    <div class="mb-3">
+        <label>Email</label>
+        <input name="email" class="form-control" value="<%= user.email %>">
+    </div>
+    <div class="mb-3">
+        <label>Age</label>
+        <input name="age" type="number" class="form-control" value="<%= user.age %>">
+    </div>
+    <button class="btn btn-warning">Update</button>
+</form>
